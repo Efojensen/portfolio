@@ -1,5 +1,11 @@
 <script lang="ts">
+    import Step from "./Step.svelte";
 
+    let steps = [
+        {name: 'E-commerce store', icon: 'fa-solid fa-cart-shopping', href:'/'},
+        {name: 'Ultimate Todos', icon: 'fa-solid fa-list-check', href:'/'},
+        {name: 'Poke', icon: 'fa-solid fa-diagram-project', href:'/'},
+    ]
 </script>
 
 <main class='flex flex-col flex-1 p-4'>
@@ -17,6 +23,33 @@
         </div>
         <div class='relative shadow-2xl grid place-items-center'>
             <img src={'images/profile.png'} alt='profile' class='object-cover z-[2] max-h-[70vh] rounded-lg opacity-45'/>
+        </div>
+    </section>
+
+    <section id='projects' class='py-20 lg:py-32 flex-col gap-24'>
+        <div class='flex flex-col gap-2 text-center'>
+            <h6 class='text-lg sm:text-xl md:text-2xl'>
+                Behold my masterpieces
+            </h6>
+            <h3 class='font-semibold text-3xl sm:text-4xl md:text-5xl'>
+                Curious to <span class='poppins text-violet-400'>see</span>
+            </h3>
+            <a href='https://www.youtube.com/watch?v=dQw4w9WgXcQ' target='_blank'
+                class='mx-auto px-4 py-2 rounded-md border border-solid border-white flex items-center gap-2 -mb-4 sm:-mb-0 mt-10 hover:border-violet-700 duration-200'>
+                <i class='fa-regular fa-circle-play'></i>
+                <p>Watch the video</p>
+            </a>
+            <div class='grid grid-cols-1 lg:grid-cols-3 gap-12 lg:gap-10 mt-10'>
+                <Step step={steps[0]}>
+                    <p></p>
+                </Step>
+                <Step step={steps[1]}>
+
+                </Step>
+                <Step step={steps[2]}>
+
+                </Step>
+            </div>
         </div>
     </section>
 </main>
